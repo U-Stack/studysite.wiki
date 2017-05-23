@@ -11,6 +11,8 @@ http://www.netfilter.org/documentation/HOWTO/netfilter-extensions-HOWTO.html#toc
 
 http://ebtables.netfilter.org/br_fw_ia/br_fw_ia.html
 
+http://ebtables.netfilter.org/
+
 网桥
 http://blog.chinaunix.net/uid-26517122-id-4369034.html
 https://wiki.linuxfoundation.org/networking/bridge
@@ -23,6 +25,12 @@ http://www.cnblogs.com/zmkeil/archive/2013/04/18/3029339.html
 其它
 http://www.sns.ias.edu/~jns/files/
 http://home.regit.org/category/netfilter/
+
+http://bbs.csdn.net/topics/390955966
+ ebtables基本使用
+http://blog.csdn.net/wuruixn/article/details/8107862
+WAF透明网桥实现方式总结
+https://www.tianmaying.com/tutorial/WAFBRIDGE
 
 linux公社文档 
 http://linux.linuxidc.com/

@@ -17,7 +17,10 @@ http://ebtables.netfilter.org/
 http://blog.chinaunix.net/uid-26517122-id-4369034.html
 https://wiki.linuxfoundation.org/networking/bridge
 
-
+Linux内核分析 - 网络[六]：网桥
+http://www.dedecms.com/knowledge/servers/linux-bsd/2012/1217/17733.html
+Linux下的虚拟Bridge实现
+http://www.cnblogs.com/zmkeil/archive/2013/04/21/3034733.html
 linux下VLAN的实现
 http://www.cnblogs.com/zmkeil/archive/2013/04/18/3029339.html
 

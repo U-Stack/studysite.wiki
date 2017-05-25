@@ -28,7 +28,8 @@ http://dog250.blog.51cto.com/2466061/1343714
 
 linux下VLAN的实现
 http://www.cnblogs.com/zmkeil/archive/2013/04/18/3029339.html
-
+Linux实现的IEEE 802.1Q VLAN
+http://blog.csdn.net/dog250/article/details/7354590
 
 其它
 http://www.sns.ias.edu/~jns/files/

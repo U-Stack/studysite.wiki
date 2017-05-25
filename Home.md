@@ -21,6 +21,11 @@ Linux内核分析 - 网络[六]：网桥
 http://www.dedecms.com/knowledge/servers/linux-bsd/2012/1217/17733.html
 Linux下的虚拟Bridge实现
 http://www.cnblogs.com/zmkeil/archive/2013/04/21/3034733.html
+
+linux网桥端口镜像
+http://blog.csdn.net/dog250/article/details/7380576
+http://dog250.blog.51cto.com/2466061/1343714
+
 linux下VLAN的实现
 http://www.cnblogs.com/zmkeil/archive/2013/04/18/3029339.html
 

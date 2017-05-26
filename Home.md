@@ -52,3 +52,6 @@ http://lib.csdn.net/base/32?source=blogtop
 
 很牛逼的一个人的博客
 http://my.csdn.net/dog250
+
+学习网站
+http://www.ecsl.cs.sunysb.edu/elibrary/linux/network/

@@ -43,3 +43,5 @@ https://www.tianmaying.com/tutorial/WAFBRIDGE
 
 linux公社文档 
 http://linux.linuxidc.com/
+linux知识库
+http://lib.csdn.net/base/32?source=blogtop

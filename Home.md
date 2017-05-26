@@ -55,3 +55,4 @@ http://my.csdn.net/dog250
 
 学习网站
 http://www.ecsl.cs.sunysb.edu/elibrary/linux/network/
+http://www.freekernel.org/cgi-bin/NeoBoard/NeoBoard.cgi?Db=pub

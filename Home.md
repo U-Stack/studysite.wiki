@@ -41,7 +41,14 @@ http://blog.csdn.net/wuruixn/article/details/8107862
 WAF透明网桥实现方式总结
 https://www.tianmaying.com/tutorial/WAFBRIDGE
 
+Linux Bridge的IP NAT细节探析
+http://fx114.net/qa-272-151842.aspx
+http://www.7zhang.com/index/cms/read/id/250982.html
+
 linux公社文档 
 http://linux.linuxidc.com/
 linux知识库
 http://lib.csdn.net/base/32?source=blogtop
+
+很牛逼的一个人的博客
+http://my.csdn.net/dog250

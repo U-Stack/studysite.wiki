@@ -56,3 +56,5 @@ http://my.csdn.net/dog250
 学习网站
 http://www.ecsl.cs.sunysb.edu/elibrary/linux/network/
 http://www.freekernel.org/cgi-bin/NeoBoard/NeoBoard.cgi?Db=pub
+追踪Linux TCP/IP代码运行--基于2.6内核 (zz)
+http://blog.csdn.net/is2120/article/details/26167131

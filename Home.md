@@ -69,3 +69,5 @@ http://blog.csdn.net/is2120/article/details/26167131
 http://www.linuxidc.com/Linux/2015-01/112034.htm
 对应的github地址
 https://github.com/marywangran/extension-of-nf_conntrack-ext
+Linux netfilter 学习笔记 之七 ip层netfilter的连接跟踪模块的概念及相关的数据结构分析
+http://blog.csdn.net/lickylin/article/details/34581295

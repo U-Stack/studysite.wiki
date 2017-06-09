@@ -26,6 +26,8 @@ http://www.dedecms.com/knowledge/servers/linux-bsd/2012/1217/17733.html
 Linux下的虚拟Bridge实现
 http://www.cnblogs.com/zmkeil/archive/2013/04/21/3034733.html
 
+
+
 linux网桥端口镜像
 http://blog.csdn.net/dog250/article/details/7380576
 http://dog250.blog.51cto.com/2466061/1343714
@@ -62,3 +64,8 @@ http://www.ecsl.cs.sunysb.edu/elibrary/linux/network/
 http://www.freekernel.org/cgi-bin/NeoBoard/NeoBoard.cgi?Db=pub
 追踪Linux TCP/IP代码运行--基于2.6内核 (zz)
 http://blog.csdn.net/is2120/article/details/26167131
+
+在Linux的连接跟踪(nf_conntrack)中缓存私有数据省去每次查找
+http://www.linuxidc.com/Linux/2015-01/112034.htm
+对应的github地址
+https://github.com/marywangran/extension-of-nf_conntrack-ext

@@ -12,6 +12,10 @@ http://www.netfilter.org/documentation/HOWTO/netfilter-extensions-HOWTO.html#toc
 http://ebtables.netfilter.org/br_fw_ia/br_fw_ia.html
 
 http://ebtables.netfilter.org/
+
+2.6.1*Linux内核中TCP的连接跟踪 
+http://blog.chinaunix.net/uid-127037-id-2919474.html
+
  Linux协议栈-netfilter(4)-期望连接
 http://blog.csdn.net/jasonchen_gbd/article/details/44877343
 Netfilter的expect连接的原理和利用

@@ -15,3 +15,18 @@ http://bbs.chinaunix.net/thread-1121482-1-1.html
 
 http://www.airoot.org/wp/
 https://blog.haohtml.com/freebsd
+
+
+FreeBSD使用大全
+http://tech.sina.com.cn/focus/FreeBSD/index.shtml
+
+FreeBSD从源码升级系统--重新编译
+http://blog.51cto.com/linuxguest/260727
+
+FreeBSD中编译JDK
+http://www.aichengxu.com/java/6900668.htm
+
+ Freebsd 系统源码升级更新 
+http://blog.chinaunix.net/uid-373784-id-365323.html
+FreeBSD 和 Linux 有什么不同
+https://linux.cn/article-5927-1.html#3_103

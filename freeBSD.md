@@ -30,3 +30,8 @@ http://www.aichengxu.com/java/6900668.htm
 http://blog.chinaunix.net/uid-373784-id-365323.html
 FreeBSD 和 Linux 有什么不同
 https://linux.cn/article-5927-1.html#3_103
+
+
+
+GNU Make自动化入门课程
+http://objectclub.jp/community/memorial/homepage3.nifty.com/masarl/article/gnu-make/rule.html

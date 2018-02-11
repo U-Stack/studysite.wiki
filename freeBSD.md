@@ -2,6 +2,10 @@
 FreeBSD 使用手册
 https://freebsdchina.github.io/freebsdhandbook/index.html
 
+FreeBSD 开发手册
+http://shouce.jb51.net/freebsd-developers-handbook/book.html#BASICS
+
+
 freebsd中文
 https://www.freebsdchina.org/
 
@@ -35,3 +39,5 @@ https://linux.cn/article-5927-1.html#3_103
 
 GNU Make自动化入门课程
 http://objectclub.jp/community/memorial/homepage3.nifty.com/masarl/article/gnu-make/rule.html
+
+

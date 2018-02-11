@@ -1,1 +1,1 @@
-make&makefile
+CURDIR make的内嵌变量，自动设置为当前目录

@@ -40,4 +40,8 @@ https://linux.cn/article-5927-1.html#3_103
 GNU Make自动化入门课程
 http://objectclub.jp/community/memorial/homepage3.nifty.com/masarl/article/gnu-make/rule.html
 
+FreeBSD中编译JDK
+http://bbs.chinaunix.net/thread-1123482-1-1.html
 
+ build.sh:交叉编译NetBSD
+http://bbs.chinaunix.net/thread-1094556-1-1.html

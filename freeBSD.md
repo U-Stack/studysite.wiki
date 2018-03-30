@@ -45,3 +45,16 @@ http://bbs.chinaunix.net/thread-1123482-1-1.html
 
  build.sh:交叉编译NetBSD
 http://bbs.chinaunix.net/thread-1094556-1-1.html
+
+
+
+http://www.tldp.org/HOWTO/pdf/
+https://wiki.debian.org/Debian_GNU/kFreeBSD_FAQ
+
+https://www.freebsd.org/doc/en/articles/linux-users/article.html
+
+Help me build a new UNIX Operating System
+https://forums.freebsd.org/threads/help-me-build-a-new-unix-operating-system.38279/
+
+
+http://marcelog.github.io/articles/cross_freebsd_compiler_in_linux.html

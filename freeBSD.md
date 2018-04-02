@@ -68,3 +68,25 @@ http://marcelog.github.io/articles/cross_freebsd_compiler_in_linux.html
 
 BSD make vs. GNU make
 https://lists.freebsd.org/pipermail/freebsd-questions/2007-April/147528.html
+
+Conceptual difference between Linux and (Free)BSD Kernel
+https://unix.stackexchange.com/questions/127538/conceptual-difference-between-linux-and-freebsd-kernel
+
+
+http://crufty.net 上的一系列文章
+Building FreeBSD in meta mode
+http://crufty.net/sjg/docs/freebsd-meta-mode.htm
+
+Building FreeBSD with bmake
+http://crufty.net/sjg/docs/freebsd-bmake.htm
+
+Building with dirdeps.mk
+http://crufty.net/help/sjg/dirdeps.htm
+
+
+FreeBSD System Programming
+http://khmere.com/freebsd_book/html/
+
+Makefiles 
+（Introduction to ``make'' for Handling Software Projects）
+http://owen.sj.ca.us/~rk/howto/slides/make/slides/

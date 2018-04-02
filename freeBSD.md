@@ -1,3 +1,9 @@
+linux 在线手册
+http://www.tldp.org/
+
+
+https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
+https://www.freebsd.org/doc/en_US.ISO8859-1/books/faq/index.html
 
 FreeBSD 使用手册
 https://freebsdchina.github.io/freebsdhandbook/index.html
@@ -58,3 +64,7 @@ https://forums.freebsd.org/threads/help-me-build-a-new-unix-operating-system.382
 
 
 http://marcelog.github.io/articles/cross_freebsd_compiler_in_linux.html
+
+
+BSD make vs. GNU make
+https://lists.freebsd.org/pipermail/freebsd-questions/2007-April/147528.html

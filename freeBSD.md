@@ -1,6 +1,8 @@
 linux 在线手册
 http://www.tldp.org/
 
+freebsd中文手册
+https://www.freebsd.org/doc/zh_CN/
 
 https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
 https://www.freebsd.org/doc/en_US.ISO8859-1/books/faq/index.html
@@ -83,6 +85,10 @@ http://crufty.net/sjg/docs/freebsd-bmake.htm
 Building with dirdeps.mk
 http://crufty.net/help/sjg/dirdeps.htm
 
+Sandbox tools
+http://www.crufty.net/sjg/docs/sb-tools.htm
+
+
 
 FreeBSD System Programming
 http://khmere.com/freebsd_book/html/
@@ -90,3 +96,21 @@ http://khmere.com/freebsd_book/html/
 Makefiles 
 （Introduction to ``make'' for Handling Software Projects）
 http://owen.sj.ca.us/~rk/howto/slides/make/slides/
+
+Speeding up builds on FreeBSD
+https://xmj.github.io/articles/sysadmin/builds_ccache_memcached.html
+
+
+麻省理工
+http://web.mit.edu/
+
+freebsd http://web.mit.edu/freebsd
+linux  http://web.mit.edu/linux/www/
+
+
+
+GNU and BSD Makefile Directives and Conditions Compatibility
+https://forums.freebsd.org/threads/gnu-and-bsd-makefile-directives-and-conditions-compatibility.48534/
+
+OS detecting makefile
+https://guolvqi001.com/topics/41566/os-detecting-makefile

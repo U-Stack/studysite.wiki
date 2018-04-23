@@ -114,3 +114,8 @@ https://forums.freebsd.org/threads/gnu-and-bsd-makefile-directives-and-condition
 
 OS detecting makefile
 https://guolvqi001.com/topics/41566/os-detecting-makefile
+
+netbsd
+http://docs.huihoo.com/netbsd/cn/netbsd.html
+
+http://unixresources.net/linux/clf/bsd/archive/00/00/49/06/490684.html

@@ -12,3 +12,9 @@ https://sq.163yun.com/blog/article/177188272434024448
 
 使用 Crash 工具分析 Linux dump 文件
 https://www.ibm.com/developerworks/cn/linux/l-cn-dumpanalyse/index.html
+
+crash 工具的主页
+http://people.redhat.com/anderson/
+
+White Paper: Red Hat Crash Utility
+http://people.redhat.com/anderson/crash_whitepaper/

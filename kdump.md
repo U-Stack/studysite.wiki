@@ -10,6 +10,17 @@ https://www.ibm.com/developerworks/cn/linux/l-cn-kdump3/index.html?mhq=Kdump&mhs
 linux系统内存dump机制介绍
 https://sq.163yun.com/blog/article/177188272434024448
 
+使用 Kdump 检查 Linux 内核崩溃
+https://linux.cn/article-8737-1.html
+
+Kexec-tools Download for Linux
+https://pkgs.org/download/kexec-tools
+
+Kernel Crash Dump
+https://help.ubuntu.com/lts/serverguide/kernel-crash-dump.html
+How do I install and configure kdump if a server hangs
+https://cloudlinux.zendesk.com/hc/en-us/articles/115004538245-How-do-I-install-and-configure-kdump-if-a-server-hangs
+
 使用 Crash 工具分析 Linux dump 文件
 https://www.ibm.com/developerworks/cn/linux/l-cn-dumpanalyse/index.html
 
@@ -18,3 +29,12 @@ http://people.redhat.com/anderson/
 
 White Paper: Red Hat Crash Utility
 http://people.redhat.com/anderson/crash_whitepaper/
+
+crash工具实践
+Linux内核调试：kdump、vmcore、crash、kernel-debuginfo
+https://blog.csdn.net/guowenyan001/article/details/19807555
+Linux内核：分析coredump文件 - 内核代码崩溃
+https://blog.csdn.net/guowenyan001/article/details/12975221
+
+Analyzing Linux kernel crash dumps with crash - The one tutorial that has it all
+https://www.dedoimedo.com/computers/crash-analyze.html#mozTocId251500

@@ -38,3 +38,6 @@ https://blog.csdn.net/guowenyan001/article/details/12975221
 
 Analyzing Linux kernel crash dumps with crash - The one tutorial that has it all
 https://www.dedoimedo.com/computers/crash-analyze.html#mozTocId251500
+
+meminfo
+https://witekio.com/blog/cat-procmeminfo-memtotal/

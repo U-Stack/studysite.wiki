@@ -51,3 +51,33 @@ https://blog.csdn.net/bestboyxie/article/details/52980456
 
 OpenDataPlane (ODP) 用户指南
 https://odp.readthedocs.io/en/latest/user_guide/index.html
+
+===================================
+多队列网卡简介
+
+https://blog.csdn.net/turkeyzhou/article/details/7528182
+
+网卡多队列及中断绑定
+
+https://blog.csdn.net/wyaibyn/article/details/14109325
+
+多队列网卡简介以及Linux通过网卡发送数据包源码解读
+
+https://blog.csdn.net/yanghua_kobe/article/details/7485254
+
+网卡多队列技术与RSS功能介绍
+
+https://blog.csdn.net/baidu_24553027/article/details/54927724
+
+Suricata文档——第七章性能
+https://www.jianshu.com/p/4653c44ea3c6
+
+RSS(Receive Side Scaling)
+
+Learning DPDK : Symmetric RSS
+https://haryachyy.wordpress.com/2019/01/18/learning-dpdk-symmetric-rss/
+
+High-Performance Network Traffic Processing Systems Using Commodity Hardware
+
+https://www.researchgate.net/publication/260813506_High-Performance_Network_Traffic_Processing_Systems_Using_Commodity_Hardware
+

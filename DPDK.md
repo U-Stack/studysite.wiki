@@ -77,6 +77,10 @@ RSS(Receive Side Scaling)
 Learning DPDK : Symmetric RSS
 https://haryachyy.wordpress.com/2019/01/18/learning-dpdk-symmetric-rss/
 
+DPDK中文-intel网卡的RSS
+
+https://blog.csdn.net/bestboyxie/article/details/64469679
+
 High-Performance Network Traffic Processing Systems Using Commodity Hardware
 
 https://www.researchgate.net/publication/260813506_High-Performance_Network_Traffic_Processing_Systems_Using_Commodity_Hardware

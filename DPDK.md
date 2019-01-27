@@ -13,6 +13,10 @@ https://blog.csdn.net/oldboy_1983/article/details/79474750
 pdf手册
 http://fast.dpdk.org/doc/pdf-guides/
 
+DPDK Test Plans 
+
+https://dpdk-test-plans.readthedocs.io/en/latest/index.html
+
 Userspace Networking with DPDK
 https://www.linuxjournal.com/content/userspace-networking-dpdk
 
